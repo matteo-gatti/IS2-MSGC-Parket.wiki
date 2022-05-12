@@ -2,12 +2,12 @@
 
 ## Team Members
 
-| Nome e cognome | E-mail                             | Matricola | Github |
+| Nome e cognome | E-mail                             | Github |
 |----------------|----------------------------------|-----------|--------|
-| Matteo Merler  | matteo.merler@studenti.unitn.it  | 209652    | [Merlo17](https://github.com/Merlo17)       | 
-| Eric Suardi    | eric.suardi@studenti.unitn.it    | 209789    | [ericsua](https://github.com/ericsua)       |
-| Matteo Gatti   | matteo.gatti-1@studenti.unitn.it | 209649    | [matteo-gatti](https://github.com/matteo-gatti)       |
-| Matteo Circa   | matteo.circa@studenti.unitn.it   | 209414    | [matteo-crypto](https://github.com/matteo-crypto)
+| Matteo Merler  | matteo.merler@studenti.unitn.it  | [Merlo17](https://github.com/Merlo17)       | 
+| Eric Suardi    | eric.suardi@studenti.unitn.it    | [ericsua](https://github.com/ericsua)       |
+| Matteo Gatti   | matteo.gatti-1@studenti.unitn.it | [matteo-gatti](https://github.com/matteo-gatti)       |
+| Matteo Circa   | matteo.circa@studenti.unitn.it   | [matteo-crypto](https://github.com/matteo-crypto)
 
 ## Project idea
 
