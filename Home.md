@@ -35,13 +35,6 @@ Sia il venditore che l’utente guadagnano dallo scambio: all’utente non riman
 
 ## Archittettura
 
-
-<style>
-th {
-   border: none!important;
-}
-</style>
-
 | Componente | Strumenti utilizzati|
 |-|-|
 | Backend   | TypeScript, Node.js (express, ...), Mongoose |
