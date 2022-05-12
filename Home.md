@@ -3,7 +3,7 @@
 ## Team Members
 
 | Nome e cognome | E-mail                             | Github |
-|----------------|----------------------------------|-----------|--------|
+|----------------|----------------------------------|--------|
 | Matteo Merler  | matteo.merler@studenti.unitn.it  | [Merlo17](https://github.com/Merlo17)       | 
 | Eric Suardi    | eric.suardi@studenti.unitn.it    | [ericsua](https://github.com/ericsua)       |
 | Matteo Gatti   | matteo.gatti-1@studenti.unitn.it | [matteo-gatti](https://github.com/matteo-gatti)       |
