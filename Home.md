@@ -2,12 +2,12 @@
 
 ## Team Members
 
-| Nome e cognome | E-mail                             | Github |
-|----------------|----------------------------------|--------|
-| Matteo Merler  | matteo.merler@studenti.unitn.it  | [Merlo17](https://github.com/Merlo17)       | 
-| Eric Suardi    | eric.suardi@studenti.unitn.it    | [ericsua](https://github.com/ericsua)       |
-| Matteo Gatti   | matteo.gatti-1@studenti.unitn.it | [matteo-gatti](https://github.com/matteo-gatti)       |
-| Matteo Circa   | matteo.circa@studenti.unitn.it   | [matteo-crypto](https://github.com/matteo-crypto)
+| Nome e cognome | Matricola | E-mail                           | Github |
+|----------------|-----------|----------------------------------|--------|
+| Matteo Merler  | 209652    | matteo.merler@studenti.unitn.it  | [Merlo17](https://github.com/Merlo17) | 
+| Eric Suardi    | 209789    | eric.suardi@studenti.unitn.it    | [ericsua](https://github.com/ericsua) |
+| Matteo Gatti   | 209649    | matteo.gatti-1@studenti.unitn.it | [matteo-gatti](https://github.com/matteo-gatti) |
+| Matteo Circa   | 209414    | matteo.circa@studenti.unitn.it   | [matteo-crypto](https://github.com/matteo-crypto)| 
 
 ## Project idea
 
@@ -54,6 +54,34 @@ Nella repository del progetto si trova sia il codice per il backend che il codic
 ```
 IS2-MSGC-Parket/
 ├── README.md
+├── backend
+│   ├── app.js
+│   ├── authentication.js
+│   ├── models
+│   │   └── user.js
+│   ├── statics.js
+│   ├── tokenChecker.js
+│   └── users.js
+├── config.js
+├── index.js
+├── package-lock.json
+├── package.json
+├── static
+│   ├── img
+│   │   ├── logo.png
+│   │   ├── map.jpg
+│   │   ├── pagapark.jpg
+│   │   ├── parcheggio.jpg
+│   │   └── prova.png
+│   └── script.js
+├── views
+│   ├── footer.ejs
+│   ├── header.ejs
+│   ├── headerLogged.ejs
+│   ├── index.ejs
+│   ├── loggedIn.ejs
+│   ├── login.ejs
+│   └── register.ejs
 └── wiki.md
 ```
 
