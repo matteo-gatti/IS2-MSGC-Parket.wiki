@@ -109,16 +109,7 @@ Abbiamo deciso di definire "done" come:
 
 # Sprint #1
 
-Ogni componente del gruppo è stato libero di scegliere una task a sua scelta, di idearla, progettarla e poi successivamente svilupparla. Una volta ultimata viene condivisa a tutto il team in modo da perfezionarla o magari per modificarne alcune parti che non sono ritenute corrette. Ogni membro del team è libero di suggerire idee o modifiche a parti di codice scritte da altri componenti, con lo scopo di migliorare il più possibile il risultato finale. Per i meeting e daily standup di gruppo è stata preferita, invece che Slack, la piattaforma Discord per il team working. 
-
-Le parti più complesse come ad esempio l'autenticazione, il deploy e il setup sono state fatte da un solo membro del gruppo, che però era in chiamata con gli altri membri del team e condivideva lo schermo, in modo che anche gli altri potessero dare il proprio contributo e/o capirne il funzionamento. Inoltre, lo strumento LiveShare di Visual Studio Code ci ha permesso di lavorare al codice in maniera collaborativa su una sola macchina, per facilitare modifiche importanti senza dover unire versioni differenti di codice provenienti da dispositivi separati.
-
-
-```
-Foto del Burndown chart coming soon, but not so soon
-```
-
-## Sprint goal
+## Goal
 
 Per questo sprint il goal deciso è il seguente:
 - Arrivare a realizzare le funzionalità primarie dell'applicazione Parket, anche se primitive e con una scarsa UI. Quindi innanzitutto la creazione di una Homepage dove poter registrarsi e di un'area personale dell'utente. In seguito l'inserimento di parcheggi per avere una lista consultabile nella Home e la gestione delle prenotazioni.
@@ -144,26 +135,48 @@ Ci siamo prefissati dei passi da seguire nella pratica, e sono:
 
 - Testing e primo deploy del progetto tramite Travis CI ed Heroku
 
-## Sprint
+## Sprint planning
+
+Ogni componente del gruppo è libero di scegliere una task a sua scelta, di idearla, progettarla e poi successivamente svilupparla. Una volta ultimata una task, viene condivisa a tutto il team in modo da perfezionarla o modificarne alcune parti che non sono ritenute corrette. Ogni membro del team è libero di suggerire idee o modifiche a parti di codice scritte da altri componenti, con lo scopo di migliorare il più possibile il risultato finale. Per i meeting, i daily standup di gruppo e il team working è stata utilizzata la piattaforma Discord.
+
+Le parti più complesse come ad esempio l'autenticazione, il deploy e il setup sono state fatte insieme da VS Code in Live Share, in modo che tutti i membri del team potessero dare il proprio contributo e/o capirne il funzionamento.
+
+Link al foglio di calcolo [Sprint #1](https://docs.google.com/spreadsheets/d/1bqKRvdunvmjixEgWJgimxz3Xa-UgzyNs37BKlpah3S0/edit#gid=1222619547&range=A1).
+
+```
+Foto del Burndown chart WIP
+```
+
+## Test cases
+
+[Link](https://docs.google.com/spreadsheets/d/1bqKRvdunvmjixEgWJgimxz3Xa-UgzyNs37BKlpah3S0/edit?pli=1#gid=1452048687&range=A1) a foglio di calcolo.
+
+## Sprint review
+
+### How to demo offline
+
+### How to demo Heroku
 
 ## Product backlog refinement
-
-## How to demo offline
-
-## How to demo Heroku
 
 ## Sprint retrospective
 
 # Sprint #2
 
-## Sprint goal
+## Goal
 
 ## Sprint
 
+## Sprint planning
+
+## Test cases
+
+## Sprint review
+
+### How to demo offline
+
+### How to demo Heroku
+
 ## Product backlog refinement
-
-## How to demo offline
-
-## How to demo Heroku
 
 ## Sprint retrospective
