@@ -165,8 +165,6 @@ Foto del Burndown chart WIP
 
 ## Goal
 
-## Sprint
-
 ## Sprint planning
 
 ## Test cases
