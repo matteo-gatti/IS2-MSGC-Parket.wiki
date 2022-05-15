@@ -25,7 +25,6 @@ Sia il venditore che l’utente guadagnano dallo scambio: all’utente non riman
 
 ## Links
 
-- [GitHub Repository](https://github.com/matteo-gatti/IS2-MSGC-Parket)
 - [Apiary]()
 - [Heroku]()
 - [Product Backlog, Sprint Backlog e testing](https://docs.google.com/spreadsheets/d/1bqKRvdunvmjixEgWJgimxz3Xa-UgzyNs37BKlpah3S0/edit?usp=sharing)
