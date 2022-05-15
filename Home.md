@@ -91,6 +91,9 @@ Abbiamo deciso di utilizzare la strategia:
 [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 ![Gitflow Workflow](https://wac-cdn.atlassian.com/dam/jcr:cc0b526e-adb7-4d45-874e-9bcea9898b4a/04%20Hotfix%20branches.svg?cdnVersion=343 "GitFlow Workflow (prova a dirlo 5 volte di fila)")
 
+## Product backlog
+
+[Link](https://docs.google.com/spreadsheets/d/1bqKRvdunvmjixEgWJgimxz3Xa-UgzyNs37BKlpah3S0/edit?usp=sharing) a foglio di calcolo.
 
 ## Definition of "done"
 
