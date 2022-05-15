@@ -2,12 +2,12 @@
 
 ## Team Members
 
-| Nome e cognome | Matricola | E-mail                           | Github |
-|----------------|-----------|----------------------------------|--------|
-| Matteo Merler  | 209652    | matteo.merler@studenti.unitn.it  | [Merlo17](https://github.com/Merlo17) | 
-| Eric Suardi    | 209789    | eric.suardi@studenti.unitn.it    | [ericsua](https://github.com/ericsua) |
-| Matteo Gatti   | 209649    | matteo.gatti-1@studenti.unitn.it | [matteo-gatti](https://github.com/matteo-gatti) |
-| Matteo Circa   | 209414    | matteo.circa@studenti.unitn.it   | [matteo-crypto](https://github.com/matteo-crypto)| 
+| Nome e cognome | Matricola | E-mail                           | Github                                            |
+|----------------|-----------|----------------------------------|---------------------------------------------------|
+| Matteo Merler  | 209652    | matteo.merler@studenti.unitn.it  | [Merlo17](https://github.com/Merlo17)             | 
+| Eric Suardi    | 209789    | eric.suardi@studenti.unitn.it    | [ericsua](https://github.com/ericsua)             |
+| Matteo Gatti   | 209649    | matteo.gatti-1@studenti.unitn.it | [matteo-gatti](https://github.com/matteo-gatti)   |
+| Matteo Circa   | 209414    | matteo.circa@studenti.unitn.it   | [matteo-crypto](https://github.com/matteo-crypto) | 
 
 ## Project idea
 
@@ -34,13 +34,13 @@ Sia il venditore che l’utente guadagnano dallo scambio: all’utente non riman
 
 ## Archittettura
 
-| Componente | Strumenti utilizzati|
-|-|-|
-| Backend   | TypeScript, Node.js (express, ...), Mongoose |
-| Frontend  | Vue.js fatto da [matteo-gatti](https://github.com/matteo-crypto) |
-| Database  | MongoDB |
-| Documentazione  | Apiary |
-| CI/CD  | Travis CI / Heroku |
+| Componente      | Strumenti utilizzati                         |
+|-----------------|----------------------------------------------|
+| Backend         | TypeScript, Node.js (express, ...), Mongoose |
+| Frontend        | Bootstrap 5, EJS                             |
+| Database        | MongoDB                                      |
+| Documentazione  | Apiary                                       |
+| CI/CD           | Travis CI / Heroku                           |
 
 
 
