@@ -176,8 +176,6 @@ Link al foglio di calcolo [Sprint #1](https://docs.google.com/spreadsheets/d/1bq
 
 ### How to demo offline
 
-### How to demo Heroku
-
 ## Product backlog refinement
 
 ## Sprint retrospective
