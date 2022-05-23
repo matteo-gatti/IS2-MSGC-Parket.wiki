@@ -201,3 +201,5 @@ Foto del Burndown chart WIP
 ## Product backlog refinement
 
 ## Sprint retrospective
+
+# Sezione finale
