@@ -56,27 +56,28 @@ Nella repository del progetto si trova sia il codice per il backend che il codic
 .
 ├── README.md
 ├── backend
-│   ├── app.js
-│   ├── authentication.js
-│   ├── insertions.js
-│   ├── insertionsNested.js
-│   ├── models
+│   ├── app.js // Router principale per assegnare specifiche rotte a router specifici
+│   ├── authentication.js // Router per gestire l'autenticazione
+│   ├── insertions.js // Router per gestire le inserzioni
+│   ├── insertionsNested.js // Router per gestire le inserzioni a partire dai parcheggi
+│   ├── models // Modelli mongoose per le risorse del servizio
 │   │   ├── insertion.js
 │   │   ├── parking.js
 │   │   ├── reservation.js
 │   │   └── user.js
-│   ├── parkings.js
-│   ├── reservations.js
-│   ├── reservationsNested.js
-│   ├── statics.js
-│   ├── tokenChecker.js
+│   ├── parkings.js // Router per gestire i parcheggi
+│   ├── reservations.js // Router per gestire le prenotazioni
+│   ├── reservationsNested.js // Router per gestire le prenotazioni a partire da inserzioni
+│   ├── statics.js // Router per le risorse statiche
+│   ├── tokenChecker.js // Definizione delle funzioni per i jsonwebtoken
 │   └── users.js
 ├── config.js
 ├── index.js
 ├── package-lock.json
 ├── package.json
-├── static
+├── static // Riorse statiche (immagini, script JavaScript)
 │   ├── img
+│   │   ├── Burndown Chart (Sprint #1).png
 │   │   ├── logo.png
 │   │   ├── map.jpg
 │   │   ├── pagapark.jpg
@@ -90,8 +91,9 @@ Nella repository del progetto si trova sia il codice per il backend che il codic
 │   ├── scriptParkings.js
 │   ├── scriptPrivateArea.js
 │   ├── scriptUserArea.js
-│   └── uploads
-├── views
+│   └── uploads // Immagini di parcheggi caricate dagli utenti
+│       └── 1653318266129.png
+├── views // Pagine EJS
 │   ├── 404page.ejs
 │   ├── detailParking.ejs
 │   ├── footer.ejs
