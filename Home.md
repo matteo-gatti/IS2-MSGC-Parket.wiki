@@ -180,6 +180,9 @@ Link al foglio di calcolo [Sprint #1](https://docs.google.com/spreadsheets/d/1bq
 
 ## Sprint retrospective
 
+Nel complesso il lavoro in team ha funzionato bene. L’utilizzo di piattaforme come [Discord] (https://discord.com/) ha semplificato molto la comunicazione all’interno del gruppo permettendoci di condividere idee, suggerimenti, pezzi di codice in maniera diretta e di effettuare in maniera molto efficace il daily scrum, inoltre questo strumento ci ha permesso di lavorare da remoto disponendo comunque di funzionalità come la condivisone dello schermo o la messaggistica dedicata. Un ulteriore strumento molto utile per la collaborazione è stato il plugin [LiveShare] (https://code.visualstudio.com/learn/collaboration/live-share) di VSCode che ci ha permesso di collaborare sulla stessa istanza del progetto in più persone, in questo modo abbiamo potuto condividere il carico di lavoro delle task per diminuire il tempo necessario a completarle. Durante questo primo sprint siamo riusciti ad implementare quasi tutte le funzionalità che ci eravamo prefissati, abbiamo deciso di tralasciare la funzionalità di pagamento in quanto ritenuta non così fondamentale a favore di una maggiore attenzione sul testing e sul perfezionamento dell'interfaccia utente. Durante lo Sprint #1 tutti i membri hanno individuato un tipo di task in cui si sentono più competenti, ma abbiamo comunque deciso di provare a differenziare il lavoro in modo da sviluppare una competenza variegata e multi disciplinare.
+Durante lo Sprint #2 cercheremo di non fossilizzarci solo sul nostro tipo di task prediletto ma di continuare a lavorare su tutte le tecnologie del progetto.
+
 # Sprint #2
 
 ## Goal
