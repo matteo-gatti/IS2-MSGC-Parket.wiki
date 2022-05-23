@@ -32,6 +32,8 @@ Sia il venditore che l’utente guadagnano dallo scambio: all’utente non riman
 - [Sprint #2](https://docs.google.com/spreadsheets/d/1bqKRvdunvmjixEgWJgimxz3Xa-UgzyNs37BKlpah3S0/edit#gid=58057294&range=A1)
 - [Testing](https://docs.google.com/spreadsheets/d/1bqKRvdunvmjixEgWJgimxz3Xa-UgzyNs37BKlpah3S0/edit#gid=1452048687&range=A1)
 
+Si prega di accedere ai link dei fogli di calcolo con un account dell'Università di Trento.
+
 ## Archittettura
 
 | Componente      | Strumenti utilizzati                         |
