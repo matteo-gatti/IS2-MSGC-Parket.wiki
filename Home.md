@@ -46,9 +46,9 @@ Sia il venditore che l’utente guadagnano dallo scambio: all’utente non riman
 
 ## Organizzazione repository
 
-Nella repository del progetto si trova sia il codice per il backend che il codice del frontend. Il codice del frontend (sviluppato in ...) si trova all'interno della cartella ... mentre il codice delle api (sviluppato in ...) si trova all'interno della cartella ...
+Nella repository del progetto si trova sia il codice per il backend che il codice del frontend. Il codice del frontend, sviluppato in _Bootstrap 5_ + _EJS_ e _JavaScript_, si trova all'interno delle cartelle "**static**" (file .js e immagini) e "**views**" (EJS). Il codice delle api, sviluppato sviluppato in _Node.js_ + _express_) si trova all'interno della cartella "**backend**".
 
-### Schema della repository WIP
+### Schema della repository
 
 ```
 .
