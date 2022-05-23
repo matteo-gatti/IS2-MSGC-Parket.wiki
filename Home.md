@@ -176,7 +176,41 @@ Link al foglio di calcolo [Sprint #1](https://docs.google.com/spreadsheets/d/1bq
 
 ### How to demo offline
 
+1. Clonare il progetto
+'''
+git clone https://github.com/matteo-gatti/IS2-MSGC-Parket.git
+'''
+
+2. Dalla root del progetto installare le dipendenze
+'''
+npm install
+'''
+
+3. Creare un file nella root del progetto .env avente le seguenti variabili d'ambiente
+'''
+# Passphrase used to generate jwt token 
+SUPER_SECRET='key_per_JWT'
+
+# DB
+USR_DB='utente_DB'
+PASS_DB='password_DB'
+# Url to the MongoDb database
+DB_URL='url_DB'
+
+NODE_ENV='development'
+'''
+
+4. Dalla root del progetto compilare e avviare il server nodejs
+'''
+npm start
+'''
+
+5. Aprire il browser e connettersi a https://localhost:5000
+
+
 ## Product backlog refinement
+
+Ci siamo resi conto di aver selezionato un gran numero di task da inserire nel backlog per questo sprint e abbiamo quindi dovuto posticipare una task al prossimo sprint. Grazie alla dimestichezza acquisita con le tecnologie del progetto siamo però in grado di rivalutare le priorità delle task rimanenti e il loro time estimate, in modo che riflettano più accuratamente la realtà in modo da arrivare a fine sprint 2# completando tutto quello che andremo ad inserire nel backlog.
 
 ## Sprint retrospective
 
