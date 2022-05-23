@@ -36,8 +36,8 @@ Sia il venditore che l’utente guadagnano dallo scambio: all’utente non riman
 
 | Componente      | Strumenti utilizzati                         |
 |-----------------|----------------------------------------------|
-| Backend         | TypeScript, Node.js (express, ...), Mongoose |
-| Frontend        | Bootstrap 5, EJS                             |
+| Backend         | Node.js (express), Mongoose                  |
+| Frontend        | Bootstrap 5, EJS, JavaScript                 |
 | Database        | MongoDB                                      |
 | Documentazione  | Apiary                                       |
 | CI/CD           | Travis CI / Heroku                           |
