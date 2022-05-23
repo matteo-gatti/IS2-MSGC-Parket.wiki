@@ -51,13 +51,21 @@ Nella repository del progetto si trova sia il codice per il backend che il codic
 ### Schema della repository WIP
 
 ```
-IS2-MSGC-Parket/
+.
 ├── README.md
 ├── backend
 │   ├── app.js
 │   ├── authentication.js
+│   ├── insertions.js
+│   ├── insertionsNested.js
 │   ├── models
+│   │   ├── insertion.js
+│   │   ├── parking.js
+│   │   ├── reservation.js
 │   │   └── user.js
+│   ├── parkings.js
+│   ├── reservations.js
+│   ├── reservationsNested.js
 │   ├── statics.js
 │   ├── tokenChecker.js
 │   └── users.js
@@ -72,14 +80,27 @@ IS2-MSGC-Parket/
 │   │   ├── pagapark.jpg
 │   │   ├── parcheggio.jpg
 │   │   └── prova.png
-│   └── script.js
+│   ├── script.js
+│   ├── scriptDetailParking.js
+│   ├── scriptInsertion.js
+│   ├── scriptNewInsertionAndParking.js
+│   ├── scriptNewParking.js
+│   ├── scriptParkings.js
+│   ├── scriptPrivateArea.js
+│   ├── scriptUserArea.js
+│   └── uploads
 ├── views
+│   ├── 404page.ejs
+│   ├── detailParking.ejs
 │   ├── footer.ejs
 │   ├── header.ejs
-│   ├── headerLogged.ejs
 │   ├── index.ejs
-│   ├── loggedIn.ejs
+│   ├── insertion.ejs
 │   ├── login.ejs
+│   ├── newPark.ejs
+│   ├── newParkFromInsertion.ejs
+│   ├── parkings.ejs
+│   ├── privateArea.ejs
 │   └── register.ejs
 └── wiki.md
 ```
