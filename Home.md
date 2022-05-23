@@ -177,17 +177,17 @@ Link al foglio di calcolo [Sprint #1](https://docs.google.com/spreadsheets/d/1bq
 ### How to demo offline
 
 1. Clonare il progetto
-'''
+```
 git clone https://github.com/matteo-gatti/IS2-MSGC-Parket.git
-'''
+```
 
 2. Dalla root del progetto installare le dipendenze
-'''
+```
 npm install
-'''
+```
 
 3. Creare un file nella root del progetto .env avente le seguenti variabili d'ambiente
-'''
+```
 # Passphrase used to generate jwt token 
 SUPER_SECRET='key_per_JWT'
 
@@ -198,12 +198,12 @@ PASS_DB='password_DB'
 DB_URL='url_DB'
 
 NODE_ENV='development'
-'''
+```
 
 4. Dalla root del progetto compilare e avviare il server nodejs
-'''
+```
 npm start
-'''
+```
 
 5. Aprire il browser e connettersi a https://localhost:5000
 
