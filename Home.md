@@ -168,7 +168,7 @@ Le parti più complesse come ad esempio l'autenticazione, il deploy e il setup s
 
 Link al foglio di calcolo [Sprint #1](https://docs.google.com/spreadsheets/d/1bqKRvdunvmjixEgWJgimxz3Xa-UgzyNs37BKlpah3S0/edit#gid=1222619547&range=A1).
 
-![Burndown Chart (Sprint #1)](https://user-images.githubusercontent.com/66713989/170031957-a6e48c9e-25fb-47c5-b64c-d3328dd43bb1.png)
+![Burndown Chart (Sprint #1)](https://user-images.githubusercontent.com/66713989/170031957-a6e48c9e-25fb-47c5-b64c-d3328dd43bb1.png "Burndown Chad")
 
 ## Test cases
 
