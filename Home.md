@@ -42,7 +42,7 @@ Si prega di accedere ai link dei fogli di calcolo con un account dell'Universit√
 | Frontend        | Bootstrap 5, EJS, JavaScript                 |
 | Database        | MongoDB                                      |
 | Documentazione  | Apiary                                       |
-| CI/CD           | Travis CI / Heroku                           |
+| CI/CD           | GitHub Actions / Heroku                      |
 
 
 
