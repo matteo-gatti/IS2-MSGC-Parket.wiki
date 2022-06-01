@@ -224,18 +224,48 @@ Durante lo Sprint #2 cercheremo di non focalizzarci solo sul nostro tipo di task
 
 ## Goal
 
+L'obbiettivo di questo Sprint è quello di terminare le funzionalità base del sito, andando quindi ad aggiungere una serie di funzionalità e "quality of life" improvements che rendando il servizio parket pronto al lancio sul mercato. Nel dettaglio ci impegnamo a introdurre:
+* modifica ed eliminzazione dei parcheggi, delle inserzioni e delle prenotazioni
+* sistema di recensioni e valutazione dei parcheggi in base alla media dei voti
+* filtro di ricerca per scremare i parcheggi disponibili
+* funzionalità di mappa per rendere ancora più intuitivo il nostro servizio
+* abbellimenti grafici, pulizia del codice, documentazione e testing migliorati
+
 ## Sprint planning
 
+Lo svolgimento dello sprint #2 segue in maniera analoga lo svolgimento del primo sprint, ma vista la maggiore conoscenza delle tecnologie siamo riusciti a svolgere le task con più facilità e autonomia, ciò nonostante per scelta preferiamo comunque continuare a collaborare dove possibile, soprattuto per quanto riguarda le funzionalità importanti e complesse.
+Abbiamo inoltre deciso di rimuovere due user stories in quanto ci siamo resi conto che risultavano fuori scope rispetto al nostro progetto, problematica che non avevamo individuato durante la prima stesura del documento di backlog.
+
+Link al foglio di calcolo [Sprint #2](https://docs.google.com/spreadsheets/d/1bqKRvdunvmjixEgWJgimxz3Xa-UgzyNs37BKlpah3S0/edit#gid=58057294&range=A1).
+
 ## Test cases
+
+[Link](https://docs.google.com/spreadsheets/d/1bqKRvdunvmjixEgWJgimxz3Xa-UgzyNs37BKlpah3S0/edit?pli=1#gid=1452048687&range=A1) a foglio di calcolo.
 
 ## Sprint review
 
 ### How to demo offline
 
+in aggiunta a quanto indicato nel primo sprint, vanno aggiunti alcuni valori nel .env:
+* pagamento
+* non ricordo cosa
+* boh
+
 ### How to demo Heroku
 
+[Link Heroku](https://is2-msgc-parket.herokuapp.com/)
+
+* creare un utente e accedere
+* inserire un parcheggio, successivamente inserire un inserzione su questo parcheggio
+
 ## Product backlog refinement
+
+Siamo riusciti a completare molto in fretta le task definite per questo sprint, possiamo notare che alcune user stories inizialmente indicate nello project backlog non siano state svolte, non per mancanza di tempo ma per il fatto che ci siamo resi conto che non fossero adatte al progetto, solo dopo aver effettivamente implementato una prima versione di quest'ultimo.
 
 ## Sprint retrospective
 
 # Sezione finale
+
+Stack Utilizzato: MEBN -- Mongo, Express, Node, Bootstrap
+* diagramma infrastrutturale del deploy finale??
+* CI / CD ??
