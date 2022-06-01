@@ -257,12 +257,18 @@ in aggiunta a quanto indicato nel primo sprint, vanno aggiunti alcuni valori nel
 
 * creare un utente e accedere
 * inserire un parcheggio, successivamente inserire un inserzione su questo parcheggio
+* creare un secondo utente
+* con questo secondo utente prenotare l'inserzione creata con il primo utente
+* visualizzare, modificare e eliminare prenotazione (utente 2) per poi poterlo fare su inserzione e parcheggio (utente 1)
 
 ## Product backlog refinement
 
 Siamo riusciti a completare molto in fretta le task definite per questo sprint, possiamo notare che alcune user stories inizialmente indicate nello project backlog non siano state svolte, non per mancanza di tempo ma per il fatto che ci siamo resi conto che non fossero adatte al progetto, solo dopo aver effettivamente implementato una prima versione di quest'ultimo.
 
 ## Sprint retrospective
+
+Siamo molto soddisfatti del lavoro di gruppo e del risultato finale del progetto, dopo la fine di questo secondo sprint siamo arrivati ad un livello di funzionalità che ci sentiamo tranquilli a deployare come versione iniziale del servizio Parket. Grazie alle competenze maturate durante il primo sprint siamo riusciti a raggiungere senza problemi i goal che ci eravamo definiti e a migliorere ulteriormente la UX fornita dal nostro sito web.
+L'importante lavoro di test ci ha permesso di comprendere errori e imprecisioni nel codice, sistemarli e documentare ancora più accuratamente le nostre API su Apiary.
 
 # Sezione finale
 
