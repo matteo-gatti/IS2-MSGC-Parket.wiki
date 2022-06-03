@@ -250,9 +250,14 @@ I test case di Sprint #1 e Sprint #2 sono separati da una linea marcata.
 ### How to demo offline
 
 In aggiunta a quanto indicato nel primo sprint, vanno aggiunti alcuni valori nel .env:
-- pagamento
-- non ricordo cosa
-- boh
+```
+# STRIPE_PR_KEY
+STRIPE_PR_KEY = 'stripe_pr_key'
+
+# GOOGLE_APPLICATION_CREDENTIALS
+GOOGLE_APPLICATION_CREDENTIALS='google_application_credentials'
+```
+Infine, va aggiunto il file .json per le GOOGLE APPLICATION CREDENTIALS nel percorso 'backend/keys/'.
 
 ### How to demo Heroku
 
@@ -282,6 +287,29 @@ L'importante lavoro di test ci ha permesso di comprendere errori e imprecisioni 
 
 # Sezione finale
 
-Stack Utilizzato: MEBN -- Mongo, Express, Node, Bootstrap
-- diagramma infrastrutturale del deploy finale??
-- CI / CD ??
+## Diagramma infrastrutturale del deploy finale
+
+## CI/CD
+
+## Stack tecnologico utilizzato
+
+Database:
+- MongoDB
+
+Sviluppo API:
+- Node.js
+- Express
+
+Frontend:
+- Bootstrap
+
+Tecnologie aggiuntive:
+- Google Cloud
+- Google Maps API
+- Google Cloud Storage
+
+Altro:
+- lorem
+
+## Conclusioni
+
