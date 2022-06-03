@@ -224,54 +224,64 @@ Durante lo Sprint #2 cercheremo di non focalizzarci solo sul nostro tipo di task
 
 ## Goal
 
-L'obbiettivo di questo Sprint è quello di terminare le funzionalità base del sito, andando quindi ad aggiungere una serie di funzionalità e "quality of life" improvements che rendando il servizio parket pronto al lancio sul mercato. Nel dettaglio ci impegnamo a introdurre:
-* modifica ed eliminzazione dei parcheggi, delle inserzioni e delle prenotazioni
-* sistema di recensioni e valutazione dei parcheggi in base alla media dei voti
-* filtro di ricerca per scremare i parcheggi disponibili
-* funzionalità di mappa per rendere ancora più intuitivo il nostro servizio
-* abbellimenti grafici, pulizia del codice, documentazione e testing migliorati
+L'obiettivo di questo Sprint è quello di terminare le funzionalità base dell'applicazione e di andare poi ad aggiungere una serie di funzionalità aggiuntive e "quality of life" improvements, per rendere il servizio Parket pronto al lancio sul mercato. Nel dettaglio, introdurremo:
+- Modifica ed eliminzazione dei parcheggi, delle inserzioni e delle prenotazioni
+- Sistema di recensioni e valutazione dei parcheggi in base alla media dei voti
+- Filtro di ricerca dei parcheggi disponibili
+- Funzionalità di mappa per rendere ancora più intuitivo il nostro servizio
+- Miglioramenti grafici, pulizia del codice, documentazione e testing migliorati
 
 ## Sprint planning
 
-Lo svolgimento dello sprint #2 segue in maniera analoga lo svolgimento del primo sprint, ma vista la maggiore conoscenza delle tecnologie siamo riusciti a svolgere le task con più facilità e autonomia, ciò nonostante per scelta preferiamo comunque continuare a collaborare dove possibile, soprattuto per quanto riguarda le funzionalità importanti e complesse.
+Lo svolgimento dello Sprint #2 segue in maniera analoga lo svolgimento del primo sprint, ma vista la maggiore conoscenza delle tecnologie siamo riusciti a svolgere le task con maggiore facilità e autonomia, ciò nonostante preferiamo comunque continuare a collaborare dove possibile, soprattuto per quanto riguarda le funzionalità importanti e complesse.
 Abbiamo inoltre deciso di rimuovere due user stories in quanto ci siamo resi conto che risultavano fuori scope rispetto al nostro progetto, problematica che non avevamo individuato durante la prima stesura del documento di backlog.
 
 Link al foglio di calcolo [Sprint #2](https://docs.google.com/spreadsheets/d/1bqKRvdunvmjixEgWJgimxz3Xa-UgzyNs37BKlpah3S0/edit#gid=58057294&range=A1).
 
+![Burndown Chart (Sprint #2)](https://user-images.githubusercontent.com/66713989/171803089-ec531b0a-3d27-4c15-a16e-aa3f57b8b3dc.png "Burndown Chad")
+
 ## Test cases
 
 [Link](https://docs.google.com/spreadsheets/d/1bqKRvdunvmjixEgWJgimxz3Xa-UgzyNs37BKlpah3S0/edit?pli=1#gid=1452048687&range=A1) a foglio di calcolo.
+I test case di Sprint #1 e Sprint #2 sono separati da una linea marcata.
 
 ## Sprint review
 
 ### How to demo offline
 
-in aggiunta a quanto indicato nel primo sprint, vanno aggiunti alcuni valori nel .env:
-* pagamento
-* non ricordo cosa
-* boh
+In aggiunta a quanto indicato nel primo sprint, vanno aggiunti alcuni valori nel .env:
+- pagamento
+- non ricordo cosa
+- boh
 
 ### How to demo Heroku
 
 [Link Heroku](https://is2-msgc-parket.herokuapp.com/)
 
-* creare un utente e accedere
-* inserire un parcheggio, successivamente inserire un inserzione su questo parcheggio
-* creare un secondo utente
-* con questo secondo utente prenotare l'inserzione creata con il primo utente
-* visualizzare, modificare e eliminare prenotazione (utente 2) per poi poterlo fare su inserzione e parcheggio (utente 1)
+Una guida per come iniziare:
+- Creare un utente e accedere
+- Inserire un parcheggio, successivamente inserire un'inserzione su questo parcheggio
+- Creare un secondo utente e prenotare l'inserzione creata con il primo utente
+- Visualizzare, modificare ed eliminare la prenotazione (utente 2)
+- Visualizzare, modificare ed eliminare l'inserzione (utente 1)
+
+Per facilitare l'accesso viene fornito già un account. Accedere direttamente dalla pagina di Login con le seguenti credenziali:
+- Username: user
+- Password: user
+
+Quando si registra un nuovo utente ricordarsi di inserire @ e .com nel campo Email, altrimenti l'indirizzo di posta non verrà accettato.
 
 ## Product backlog refinement
 
-Siamo riusciti a completare molto in fretta le task definite per questo sprint, possiamo notare che alcune user stories inizialmente indicate nello project backlog non siano state svolte, non per mancanza di tempo ma per il fatto che ci siamo resi conto che non fossero adatte al progetto, solo dopo aver effettivamente implementato una prima versione di quest'ultimo.
+Siamo riusciti a completare molto velocemente le task definite per questo sprint. Inoltre, alcune user story inizialmente indicate nello project backlog non sono state svolte, non per mancanza di tempo ma per il fatto che ci siamo resi conto che non erano adatte al progetto, solo dopo aver effettivamente implementato una prima versione di quest'ultimo.
 
 ## Sprint retrospective
 
-Siamo molto soddisfatti del lavoro di gruppo e del risultato finale del progetto, dopo la fine di questo secondo sprint siamo arrivati ad un livello di funzionalità che ci sentiamo tranquilli a deployare come versione iniziale del servizio Parket. Grazie alle competenze maturate durante il primo sprint siamo riusciti a raggiungere senza problemi i goal che ci eravamo definiti e a migliorere ulteriormente la UX fornita dal nostro sito web.
+Siamo molto soddisfatti del lavoro di gruppo e del risultato finale del progetto. Dopo la fine di questo secondo sprint siamo arrivati ad un livello di funzionalità soddisfacenti. Grazie alle competenze maturate durante il primo sprint siamo riusciti a raggiungere senza problemi i goal che ci eravamo definiti e a migliorere ulteriormente la UX fornita dal nostro sito web.
 L'importante lavoro di test ci ha permesso di comprendere errori e imprecisioni nel codice, sistemarli e documentare ancora più accuratamente le nostre API su Apiary.
 
 # Sezione finale
 
 Stack Utilizzato: MEBN -- Mongo, Express, Node, Bootstrap
-* diagramma infrastrutturale del deploy finale??
-* CI / CD ??
+- diagramma infrastrutturale del deploy finale??
+- CI / CD ??
