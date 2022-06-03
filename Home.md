@@ -54,53 +54,88 @@ Nella repository del progetto si trova sia il codice per il backend che il codic
 
 ```
 .
+├── LICENSE
+├── Procfile
 ├── README.md
 ├── backend
-│   ├── app.js // Router principale per assegnare specifiche rotte a router specifici
-│   ├── authentication.js // Router per gestire l'autenticazione
-│   ├── insertions.js // Router per gestire le inserzioni
-│   ├── insertionsNested.js // Router per gestire le inserzioni a partire dai parcheggi
-│   ├── models // Modelli mongoose per le risorse del servizio
+│   ├── app.js
+│   ├── app.test.js
+│   ├── authentication.js
+│   ├── authentication.test.js
+│   ├── gcloud
+│   │   └── gcloud.js
+│   ├── insertions.js
+│   ├── insertions.test.js
+│   ├── insertionsNested.js
+│   ├── insertionsNested.test.js
+│   ├── keys
+│   │   └── msgc-parket-5c8743586c6a.json
+│   ├── models
 │   │   ├── insertion.js
 │   │   ├── parking.js
 │   │   ├── reservation.js
+│   │   ├── review.js
 │   │   └── user.js
-│   ├── parkings.js // Router per gestire i parcheggi
-│   ├── reservations.js // Router per gestire le prenotazioni
-│   ├── reservationsNested.js // Router per gestire le prenotazioni a partire da inserzioni
-│   ├── statics.js // Router per le risorse statiche
-│   ├── tokenChecker.js // Definizione delle funzioni per i jsonwebtoken
-│   └── users.js
+│   ├── parkings.js
+│   ├── parkings.test.js
+│   ├── reservations.js
+│   ├── reservations.test.js
+│   ├── reservationsNested.js
+│   ├── reservationsNested.test.js
+│   ├── reviewsNested.js
+│   ├── reviewsNested.test.js
+│   ├── statics.js
+│   ├── stripe
+│   │   └── stripe.js
+│   ├── tokenChecker.js
+│   ├── users.js
+│   └── users.test.js
 ├── config.js
 ├── index.js
+├── jest.config.js
 ├── package-lock.json
 ├── package.json
-├── static // Riorse statiche (immagini, script JavaScript)
+├── static
+│   ├── css
+│   │   └── searchbar.css
 │   ├── img
-│   │   ├── Burndown Chart (Sprint #1).png
+│   │   ├── grey-star.svg
+│   │   ├── gruth.jpg
+│   │   ├── ironman.jpg
 │   │   ├── logo.png
 │   │   ├── map.jpg
 │   │   ├── pagapark.jpg
 │   │   ├── parcheggio.jpg
-│   │   └── prova.png
+│   │   ├── parking-pin.png
+│   │   ├── powered_by_google_on_white.png
+│   │   ├── prova.png
+│   │   ├── shangchi.jpg
+│   │   ├── star.svg
+│   │   └── strange.jpg
 │   ├── script.js
 │   ├── scriptDetailParking.js
+│   ├── scriptInfo.js
 │   ├── scriptInsertion.js
+│   ├── scriptMap.js
+│   ├── scriptModifyParking.js
 │   ├── scriptNewInsertionAndParking.js
 │   ├── scriptNewParking.js
 │   ├── scriptParkings.js
 │   ├── scriptPrivateArea.js
 │   ├── scriptUserArea.js
-│   └── uploads // Immagini di parcheggi caricate dagli utenti
-│       └── 1653318266129.png
-├── views // Pagine EJS
+│   └── uploads
+├── views
 │   ├── 404page.ejs
+│   ├── cancel.ejs
 │   ├── detailParking.ejs
 │   ├── footer.ejs
 │   ├── header.ejs
 │   ├── index.ejs
+│   ├── info.ejs
 │   ├── insertion.ejs
 │   ├── login.ejs
+│   ├── map.ejs
+│   ├── modifyPark.ejs
 │   ├── newPark.ejs
 │   ├── newParkFromInsertion.ejs
 │   ├── parkings.ejs
