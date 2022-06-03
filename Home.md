@@ -311,6 +311,8 @@ Per facilitare l'accesso viene fornito già un account. Accedere direttamente da
 
 Quando si registra un nuovo utente ricordarsi di inserire @ e .com nel campo Email, altrimenti l'indirizzo di posta non verrà accettato.
 
+Per confermare una prenotazione è necessario pagare con Stripe. Nella fase di pagamento i dati non devono essere corretti, a meno della carta che deve essere 4242 4242 4242 4242.
+
 ## Product backlog refinement
 
 Siamo riusciti a completare molto velocemente le task definite per questo sprint. Inoltre, alcune user story inizialmente indicate nello project backlog non sono state svolte, non per mancanza di tempo ma per il fatto che ci siamo resi conto che non erano adatte al progetto, solo dopo aver effettivamente implementato una prima versione di quest'ultimo.
@@ -342,6 +344,7 @@ Tecnologie aggiuntive:
 - Google Cloud
 - Google Maps API
 - Google Cloud Storage
+- Stripe
 
 Altro:
 - lorem
