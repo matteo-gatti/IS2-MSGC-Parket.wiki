@@ -260,7 +260,7 @@ Durante lo Sprint #2 cercheremo di non focalizzarci solo sul nostro tipo di task
 ## Goal
 
 L'obiettivo di questo Sprint è quello di terminare le funzionalità base dell'applicazione e di andare poi ad aggiungere una serie di funzionalità aggiuntive e "quality of life" improvements, per rendere il servizio Parket pronto al lancio sul mercato. Nel dettaglio, introdurremo:
-- Modifica ed eliminzazione dei parcheggi, delle inserzioni e delle prenotazioni
+- Modifica ed eliminazione dei parcheggi, delle inserzioni e delle prenotazioni
 - Sistema di recensioni e valutazione dei parcheggi in base alla media dei voti
 - Filtro di ricerca dei parcheggi disponibili
 - Funzionalità di mappa per rendere ancora più intuitivo il nostro servizio
