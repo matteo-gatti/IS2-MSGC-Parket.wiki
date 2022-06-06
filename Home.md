@@ -46,8 +46,6 @@ Si prega di accedere ai link dei fogli di calcolo con un account dell'Universit√
 | Testing                | Jest                                                            |
 | CI/CD                  | GitHub Actions / Heroku                                         |
 
-
-
 ## Organizzazione repository
 
 Nella repository del progetto si trova sia il codice per il backend che il codice del frontend. Il codice del frontend, sviluppato in _Bootstrap 5_ + _EJS_ + _JavaScript_, si trova all'interno delle cartelle "**static**" (file .js e immagini) e "**views**" (EJS). Il codice delle api, sviluppato sviluppato in _Node.js_ + _express_, si trova all'interno della cartella "**backend**".
