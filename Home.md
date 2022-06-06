@@ -42,7 +42,7 @@ Si prega di accedere ai link dei fogli di calcolo con un account dell'Universit�
 | Servizi di terze parti | Google Cloud Platform (Google Maps API, Google Storage), Stripe |
 | Frontend               | Bootstrap 5, EJS, JavaScript                                    |
 | Database               | MongoDB                                                         |
-| Documentazione         | Apiary                                                          |
+| Documentazione         | Apiary (API Blueprint)                                          |
 | Testing                | Jest                                                            |
 | CI/CD                  | GitHub Actions / Heroku                                         |
 
@@ -326,9 +326,6 @@ Siamo riusciti a completare molto velocemente le task definite per questo sprint
 Siamo molto soddisfatti del lavoro di gruppo e del risultato finale del progetto. Dopo la fine di questo secondo sprint siamo arrivati ad un livello di funzionalità soddisfacenti. Grazie alle competenze maturate durante il primo sprint siamo riusciti a raggiungere senza problemi i goal che ci eravamo definiti e a migliorere ulteriormente la UX fornita dal nostro sito web.
 L'importante lavoro di test ci ha permesso di comprendere errori e imprecisioni nel codice, sistemarli e documentare ancora più accuratamente le nostre API su Apiary.
 
-## Differenze API v1 e v2
-Tutte le funzionalità delle API v1 sono state riportate nella nuova versione v2, aggiungendo ulteriori metodi (come PUT e DELETE per la modifica della maggior parte delle risorse) e l'aggiunta della risorsa per le recensioni, con tutti i collegamenti relativi. Ulteriori dettagli sono stati perfezionati negli endpoint già esistenti.
-
 # Sezione finale
 
 ## Diagramma infrastrutturale del deploy finale
@@ -370,3 +367,11 @@ Tecnologie aggiuntive:
 Nel complesso siamo molto soddisfatti dello sviluppo del progetto e del risultato finale. Il team ha lavorato molto bene, anche grazie a precedenti collaborazioni, ma soprattutto grazie alle diverse metodologie e strumenti utilizzati. Col senno di poi la scelta iniziale di usare uno stack più semplice con Vanilla JS e Bootstrap per il frontend si è rivelata un'arma a doppio taglio, in quanto usare TypeScript ed un framework come Vue.js avrebbe probabilmente rallentato il lavoro inizialmente, ma avrebbe risparmiato molto tempo in seguito (come nell'implementazione dei datepicker per il calendario). 
 
 Ci sarebbero state molte altre feature aggiuntive e progetti da integrare nel sistema, come l'autenticazione con servizi di terze parti (ad esempio con una libreria come Auth0), maggiore pulizia nell'interfaccia (magari con più attenzione verso ai dispositivi mobili) ed il sistema di segnalazione dei parcheggi pubblici descritto nel product backlog iniziale. Purtroppo il periodo sfortunato degli sprint, specialmente il secondo, in concomitanza con l'ultima sessione di esami in cui tutto il team prevede di laurearsi ha rubato del tempo al progetto in generale ed ha portato ad alcune scelte volte alla velocità di implementazione (come l'utilizzo di Bootstrap al posto di Vue). Sarebbe stato bello avere più tempo per curare meglio i dettagli, ma riteniamo comunque di aver fatto un buon lavoro con il tempo che avevamo a disposizione.
+
+## Note aggiuntive
+
+### OpenAPI 3.0 vs API Blueprint
+La scelta di utilizzare API Blueprint per la stesura documentazione invece di OpenAPI 3.0/Swagger è stata causata da una coincidenza/misunderstanding, in quanto nell'[esempio](https://easylib.docs.apiary.io/#) di EasyLib il pulsante di Download per qualche motivo mostra il file come "API Blueprint", anche se poi scaricando ci si accorge che è scritto in OpenAPI. Ci siamo accorti di questo errore troppo tardi nel progetto, quando il file di documentazione contava già più di 1000 righe e tentativi di traduzione con dei tool online non sono andati a buon fine. Abbiamo quindi deciso di terminare con la scelta iniziale.
+
+### Differenze API v1 e v2
+Tutte le funzionalità delle API v1 sono state riportate nella nuova versione v2, aggiungendo ulteriori metodi (come PUT e DELETE per la modifica della maggior parte delle risorse) e l'aggiunta della risorsa per le recensioni, con tutti i collegamenti relativi. Ulteriori dettagli sono stati perfezionati negli endpoint già esistenti.
