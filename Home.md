@@ -296,6 +296,15 @@ Infine, va aggiunto il file .json per le GOOGLE APPLICATION CREDENTIALS nel perc
 
 Da notare che queste chiavi sono private e le chiavi originali del progetto non sono quindi disponibili. Se si desidera testare offline tutte le integrazioni esterne è necessario registrare degli account personali. 
 
+Per [Stripe](https://stripe.com/it) occorre registrare un account di test developer (senza l'obbligo di confermarlo con dati reali) ed inserire la chiave privata nel file `.env`.
+
+Per [Google Cloud](https://cloud.google.com/?hl=it) occorre:
+- Registrare un account
+- Creare un nuovo progetto gratuito
+- Creare un "bucket" di Google Cloud Storage e chiamarlo "parket-pictures"
+- Scaricare le chiavi private in JSON e inserirlo nella cartella `backend/keys/`
+- Inserire, come già riportato sopra, le chiavi necessarie nel file `.env`
+
 ### How to demo Heroku
 
 [Link Heroku](https://is2-msgc-parket.herokuapp.com/)
