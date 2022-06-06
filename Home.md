@@ -36,14 +36,15 @@ Si prega di accedere ai link dei fogli di calcolo con un account dell'Universit�
 
 ## Archittettura
 
-| Componente      | Strumenti utilizzati                         |
-|-----------------|----------------------------------------------|
-| Backend         | Node.js (express), Mongoose                  |
+| Componente             | Strumenti utilizzati                                            |
+|------------------------|-----------------------------------------------------------------|
+| Backend                | Node.js (express), Mongoose                                     |
 | Servizi di terze parti | Google Cloud Platform (Google Maps API, Google Storage), Stripe |
-| Frontend        | Bootstrap 5, EJS, JavaScript                 |
-| Database        | MongoDB                                      |
-| Documentazione  | Apiary                                       |
-| CI/CD           | GitHub Actions / Heroku                      |
+| Frontend               | Bootstrap 5, EJS, JavaScript                                    |
+| Database               | MongoDB                                                         |
+| Documentazione         | Apiary                                                          |
+| Testing                | Jest                                                            |
+| CI/CD                  | GitHub Actions / Heroku                                         |
 
 
 
@@ -362,4 +363,5 @@ Tecnologie aggiuntive:
 - Stripe
 
 ## Conclusioni
-
+Nel complesso siamo molto soddisfatti dello sviluppo del progetto e del risultato finale. Il lavoro in team ha funzionato molto bene anche grazie al precedente affiatamento del team, ma anche grazie alle diverse metodologie e strumenti utilizzati. Col senno di poi la scelta iniziale di usare uno stack più semplice con Vanilla JS e Bootstrap per il frontend si è rivelata un'arma a doppio taglio, in quanto usare TypeScript ed un framework come Vue.js avrebbe probabilmente rallentato il lavoro inizialmente, ma avrebbe risparmiato molto tempo in seguito (come nell'implementazione dei datepicker per il calendario). 
+Ci sarebbero state molte altre feature aggiuntive e progetti da integrare nel sistema, come autenticazione con servizi di terze parti (ad esempio con una libreria come Auth0), maggiore pulizia nell'interfaccia (magari con più attenzione verso ai dispositivi mobili) ed il sistema di segnalazione dei parcheggi pubblici descritto nel product backlog iniziale. Purtroppo il periodo sfortunato degli sprint (specialmente il secondo) in concomitanza con l'ultima sessione di esami in cui tutto il team prevede di laurearsi ha rubato del tempo al progetto in generale ed ha portato ad alcune scelte volte alla velocità di implementazione (come l'utilizzo di Bootstrap al posto di Vue). Sarebbe stato bello avere più tempo a disposizione per favorire una cura maggiore dei dettagli, ma riteniamo comunque di aver fatto un buon lavoro con quanto a disposizione.
