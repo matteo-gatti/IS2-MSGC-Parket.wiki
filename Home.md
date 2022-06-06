@@ -39,6 +39,7 @@ Si prega di accedere ai link dei fogli di calcolo con un account dell'Universit�
 | Componente      | Strumenti utilizzati                         |
 |-----------------|----------------------------------------------|
 | Backend         | Node.js (express), Mongoose                  |
+| Servizi di terze parti | Google Cloud Platform (Google Maps API, Google Storage), Stripe |
 | Frontend        | Bootstrap 5, EJS, JavaScript                 |
 | Database        | MongoDB                                      |
 | Documentazione  | Apiary                                       |
@@ -336,6 +337,9 @@ L'infrastruttura scelta è stata quella affrontata a lezione. Pertanto la projec
 - La fase implementativa è stata portata a termine seguendo la **metodologia agile**
 
 ## CI/CD
+- GitHub Actions (NodeJS)
+- Jest per testing
+- Heroku per deployment
 
 ## Stack tecnologico utilizzato
 
@@ -354,9 +358,6 @@ Tecnologie aggiuntive:
 - Google Maps API
 - Google Cloud Storage
 - Stripe
-
-Altro:
-- lorem
 
 ## Conclusioni
 
