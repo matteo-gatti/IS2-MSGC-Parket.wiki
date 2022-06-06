@@ -326,6 +326,15 @@ L'importante lavoro di test ci ha permesso di comprendere errori e imprecisioni 
 
 ## Diagramma infrastrutturale del deploy finale
 
+L'infrastruttura scelta è stata quella affrontata a lezione. Pertanto la project architecture è quella illustrata qui di seguito:
+
+![Cattura](https://user-images.githubusercontent.com/66713989/172189993-1ef2b49d-297f-4849-b723-e41019cb3b86.PNG)
+
+- Web Front-end: Bootstrap
+- Web Service: Node.js
+- Persistent layer: MongoDB
+- La fase implementativa è stata portata a termine seguendo la metodologia agile
+
 ## CI/CD
 
 ## Stack tecnologico utilizzato
