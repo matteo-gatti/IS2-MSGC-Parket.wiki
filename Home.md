@@ -326,6 +326,9 @@ Siamo riusciti a completare molto velocemente le task definite per questo sprint
 Siamo molto soddisfatti del lavoro di gruppo e del risultato finale del progetto. Dopo la fine di questo secondo sprint siamo arrivati ad un livello di funzionalità soddisfacenti. Grazie alle competenze maturate durante il primo sprint siamo riusciti a raggiungere senza problemi i goal che ci eravamo definiti e a migliorere ulteriormente la UX fornita dal nostro sito web.
 L'importante lavoro di test ci ha permesso di comprendere errori e imprecisioni nel codice, sistemarli e documentare ancora più accuratamente le nostre API su Apiary.
 
+## Differenze API v1 e v2
+Tutte le funzionalità delle API v1 sono state riportate nella nuova versione v2, aggiungendo ulteriori metodi (come PUT e DELETE per la modifica della maggior parte delle risorse) e l'aggiunta della risorsa per le recensioni, con tutti i collegamenti relativi. Ulteriori dettagli sono stati perfezionati negli endpoint già esistenti.
+
 # Sezione finale
 
 ## Diagramma infrastrutturale del deploy finale
