@@ -36,15 +36,17 @@ Si prega di accedere ai link dei fogli di calcolo con un account dell'Universit�
 
 ## Archittettura
 
-| Componente             | Strumenti utilizzati                                            |
-|------------------------|-----------------------------------------------------------------|
-| Backend                | Node.js (express), Mongoose                                     |
-| Servizi di terze parti | Google Cloud Platform (Google Maps API, Google Storage), Stripe |
-| Frontend               | Bootstrap 5, EJS, JavaScript                                    |
-| Database               | MongoDB                                                         |
-| Documentazione         | Apiary (API Blueprint)                                          |
-| Testing                | Jest                                                            |
-| CI/CD                  | GitHub Actions / Heroku                                         |
+| Componente             | Strumenti utilizzati                                                   |
+|------------------------|------------------------------------------------------------------------|
+| Backend                | Node.js (express), Mongoose                                            |
+| Servizi di terze parti | Google Cloud Platform (Google Maps API, Google Cloud Storage*), Stripe |
+| Frontend               | Bootstrap 5, EJS, JavaScript                                           |
+| Database               | MongoDB                                                                |
+| Documentazione         | Apiary (API Blueprint)                                                 |
+| Testing                | Jest                                                                   |
+| CI/CD                  | GitHub Actions / Heroku                                                |
+
+* Google Cloud Storage è stato utilizzato per caricare le foto dei vari parcheggi, in quanto Heroku cancella le foto caricate in locale dopo 24 ore. Sembrava inoltre una scelta di architettura più sensibile utilizzare un provider come GCP, in quanto il progetto integrava già le API di Google Maps.
 
 ## Organizzazione repository
 
