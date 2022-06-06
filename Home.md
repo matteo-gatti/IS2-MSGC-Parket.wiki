@@ -295,6 +295,8 @@ GOOGLE_APPLICATION_CREDENTIALS='google_application_credentials'
 ```
 Infine, va aggiunto il file .json per le GOOGLE APPLICATION CREDENTIALS nel percorso 'backend/keys/'.
 
+Da notare che queste chiavi sono private e le chiavi originali del progetto non sono quindi disponibili. Se si desidera testare offline tutte le integrazioni esterne è necessario registrare degli account personali. 
+
 ### How to demo Heroku
 
 [Link Heroku](https://is2-msgc-parket.herokuapp.com/)
