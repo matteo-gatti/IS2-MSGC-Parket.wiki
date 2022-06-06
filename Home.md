@@ -315,7 +315,7 @@ Per facilitare l'accesso viene fornito già un account. Accedere direttamente da
 
 Quando si registra un nuovo utente ricordarsi di inserire @ e .com nel campo Email, altrimenti l'indirizzo di posta non verrà accettato.
 
-Per confermare una prenotazione è necessario pagare con Stripe. Nella fase di pagamento i dati non devono essere corretti, a meno della carta che deve essere 4242 4242 4242 4242.
+Per confermare una prenotazione è necessario pagare con Stripe. Nella fase di pagamento i dati non devono essere corretti, a meno della carta che deve essere 4242 4242 4242 4242 ([esempio](https://stripe.com/docs/testing) carte per testing).
 
 ## Product backlog refinement
 
