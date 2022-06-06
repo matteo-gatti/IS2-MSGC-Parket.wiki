@@ -46,7 +46,7 @@ Si prega di accedere ai link dei fogli di calcolo con un account dell'Universit�
 | Testing                | Jest                                                                   |
 | CI/CD                  | GitHub Actions / Heroku                                                |
 
-* Google Cloud Storage è stato utilizzato per caricare le foto dei vari parcheggi, in quanto Heroku cancella le foto caricate in locale dopo 24 ore. Sembrava inoltre una scelta di architettura più sensibile utilizzare un provider come GCP, in quanto il progetto integrava già le API di Google Maps.
+*Google Cloud Storage è stato utilizzato per caricare le foto dei vari parcheggi, in quanto Heroku cancella le foto caricate in locale dopo 24 ore. Sembrava inoltre una scelta di architettura più sensibile utilizzare un provider come GCP, in quanto il progetto integrava già le API di Google Maps.
 
 ## Organizzazione repository
 
