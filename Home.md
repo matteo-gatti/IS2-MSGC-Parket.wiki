@@ -324,7 +324,7 @@ Per facilitare l'accesso viene fornito già un account. Accedere direttamente da
 - Username: user
 - Password: user
 
-Quando si registra un nuovo utente ricordarsi di inserire @ e .com nel campo Email, altrimenti l'indirizzo di posta non verrà accettato.
+Quando si registra un nuovo utente ricordarsi di utilizzare la struttura standard per l'indirizzo email (xx.xx@xx.xx) con chiocciola e dominio alla fine.
 
 Per confermare una prenotazione è necessario pagare con Stripe. Nella fase di pagamento i dati non devono essere corretti, a meno della carta che deve essere 4242 4242 4242 4242 ([esempio](https://stripe.com/docs/testing) carte per testing).
 
@@ -348,7 +348,7 @@ L'infrastruttura scelta è stata quella affrontata a lezione. Pertanto la projec
 - **Web Front-end**: Bootstrap
 - **Web Service**: Node.js
 - **Persistent layer**: MongoDB
-- La fase implementativa è stata portata a termine seguendo la **metodologia agile**
+- La fase implementativa è stata portata a termine seguendo la **metodologia Agile SCRUM**
 
 ## CI/CD
 - GitHub Actions (NodeJS)
