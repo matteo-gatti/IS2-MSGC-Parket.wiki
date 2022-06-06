@@ -48,7 +48,7 @@ Si prega di accedere ai link dei fogli di calcolo con un account dell'Universit�
 
 *Google Cloud Storage è stato utilizzato per caricare le foto dei vari parcheggi, in quanto Heroku cancella le foto caricate in locale dopo 24 ore. Sembrava inoltre una scelta di architettura più sensibile utilizzare un provider come GCP, in quanto il progetto integrava già le API di Google Maps.
 
-**Stripe è stato utilizzato per simulare le operazioni di pagamento in maniera realistica. Per espandere il progetto basterebbe ipoteticamente utilizzare le API di stripe in modalità regolare invece che di testing senza ulteriori cambi di infrastruttura.
+**Stripe è stato utilizzato per simulare le operazioni di pagamento in maniera realistica. Per espandere il progetto basterebbe ipoteticamente utilizzare le API di Stripe in modalità regolare invece che di testing senza ulteriori cambi di infrastruttura.
 
 ## Organizzazione repository
 
@@ -306,7 +306,7 @@ Per [Google Cloud](https://cloud.google.com/?hl=it) occorre:
 - Registrare un account
 - Creare un nuovo progetto gratuito
 - Creare un "bucket" di Google Cloud Storage e chiamarlo "parket-pictures"
-- Scaricare le chiavi private in JSON e inserirlo nella cartella `backend/keys/`
+- Scaricare le chiavi private in JSON e inserirle nella cartella `backend/keys/`
 - Inserire, come già riportato sopra, le chiavi necessarie nel file `.env`
 
 ### How to demo Heroku
@@ -377,7 +377,7 @@ Tecnologie aggiuntive:
 
 Nel complesso siamo molto soddisfatti dello sviluppo del progetto e del risultato finale. Il team ha lavorato molto bene, anche grazie a precedenti collaborazioni, ma soprattutto grazie alle diverse metodologie e strumenti utilizzati. Col senno di poi la scelta iniziale di usare uno stack più semplice con Vanilla JS e Bootstrap per il frontend si è rivelata un'arma a doppio taglio, in quanto usare TypeScript ed un framework come Vue.js avrebbe probabilmente rallentato il lavoro inizialmente, ma avrebbe risparmiato molto tempo in seguito (come nell'implementazione dei datepicker per il calendario). 
 
-Ci sarebbero state molte altre feature aggiuntive e progetti da integrare nel sistema, come l'autenticazione con servizi di terze parti (ad esempio con una libreria come Auth0), maggiore pulizia nell'interfaccia (magari con più attenzione verso ai dispositivi mobili) ed il sistema di segnalazione dei parcheggi pubblici descritto nel product backlog iniziale. Purtroppo il periodo sfortunato degli sprint, specialmente il secondo, in concomitanza con l'ultima sessione di esami in cui tutto il team prevede di laurearsi ha rubato del tempo al progetto in generale ed ha portato ad alcune scelte volte alla velocità di implementazione (come l'utilizzo di Bootstrap al posto di Vue). Sarebbe stato bello avere più tempo per curare meglio i dettagli, ma riteniamo comunque di aver fatto un buon lavoro con il tempo che avevamo a disposizione.
+Per il futuro e una prossima Sprint #3 ci riserviamo la realizzazione di feature aggiuntive e progetti da integrare nel sistema, come l'autenticazione con servizi di terze parti (ad esempio con una libreria come Auth0), una maggiore pulizia dell'interfaccia (magari con più attenzione verso ai dispositivi mobili) e la moderazione dei contenuti inseriti dagli utenti, come le recensioni o i parcheggi.
 
 ## Note aggiuntive
 
